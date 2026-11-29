@@ -1,18 +1,3 @@
-Is your back-office data ready to drive AI value?
-Private Equity Keeps Betting Bigger On The RIA Business
-After the Big Climate Summits Are Over
-Catalyzing Climate Action Through Universities (Blog)
-Antora snags $550M for heat batteries to run data centers and factories
-포스코인터내셔널, 브라질 희토류 공급망 확보…‘탈중국화’ 가속
-가입자 경쟁 다음은 ‘AI 공장’…SKT·LGU+·KT, 데이터센터 전쟁 시작됐다
-Judge says Trump admin still lacks evidence for Anthropic ‘supply-chain risk’ label
-Google DeepMind’s new AI model can control a robot’s entire body
-Dili raises $21.7M to bring AI compliance to the infrastructure boom
-LinkedIn adds a button to report AI-generated ‘slop’
-Rogue OpenAI agent that hacked startup tried to attack other firms
-Family office GreenBear reducing PE and VC exposure, favors SMAs
-Battery Storage Startup Antora Closes $550M Series C In One Of Year’s Largest Cleantech Rounds
-Drone Startup SUIND Raises Rs 20.5 Crore in Seed Round Led by Transition VC | Startup Story
 민선 9기 '경북투자유치특별위' 출범...45조 원 목표
 빌게이츠 투자한 ‘배터리 스타트업’ 7800억원 규모 투자 유치│Global Money Club
 【ESG Deal】골드만삭스, RWE 美 분산형 청정에너지 사업 인수·DHL, 마드리드 SAF 조달·벤츠, 저탄소 알루미늄 확대
@@ -1998,3 +1983,18 @@ Korea Startup Forum Makes Jeju a Growth Hub for Startups… Public-Private Coope
 Three lines of defense in the age of agentic AI
 How Agentic AI is transforming the future of procurement
 Why nature is a growing part of climate reporting
+폴란드, 배터리 부족에 EU 규제 완화 요구
+세계 산호초 96%, 붕괴 위기
+“전 아무것도 한 게 없는 것 같아요”...그 말을 바꾸는 커리어 교육, 매치워크
+Samsung Electronics gears up for debut of its first humanoid robot
+96%는 3개월간 재생 0회…타이달, AI만으로 만든 2,700만곡 삭제
+From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI
+[IPO 캘린더] [11/30~12/4] 유캐스트 코스닥 상장…KTE·태석광학 수요예측
+[IR Briefing | 이노보테라퓨틱스 IPO] 박희동 대표 "AI로 신약 후보물질 조기 발굴, 2028년 기술이전 본격화"
+Euro-Zone Inflation Is Seen Weaker for First Time in Five Months
+MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic
+Trump demands probe of GDP data released before midterms
+다시 고개 드는 '7% 주담대'…더 강해진 한은의 긴축 신호
+KPMG comments on the Bank of England’s Financial Stability report
+AI in finance: the hidden advantage for tech companies
+How Tech companies can break out of the AI ROI trap
