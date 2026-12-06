@@ -1,21 +1,3 @@
-Reach Capital closes $265 million for fifth fund and a focus on inclusive AI
-Starcloud raises $250 million for orbital data centers as launch options dry up
-Private Equity Fundraising H1: Fundraising Tops $300 Billion
-California Draws More Startup Investment Than All Other 49 States Combined
-The DOJ is investigating a16z. What does this mean for venture capital?
-Kenosha-based Dick’s Roof Repair acquired by private equity portfolio company
-Tracking the cost of Donald Trump’s tariffs
-Copyright does not protect AI-generated content in EU
-Texas Sets December Deadline for Grid Reviews on Data Centers, Crypto Miners
-Beyond the copilot: Scaling the agentic product development life cycle
-AI and ESG: Turning sustainability data into strategic insights
-Reinventing the European pulp and paper operating model
-Neocrete Raises $3.5 Million to Cut Carbon and Cost of Concrete
-Mafix Raises $5.4 Million to Turn Rocks into Carbon-Removing Fertilizer
-This Century’s Growth Story Is Climate, Not AI
-Nvidia to Pay AI Startup Poolside a $6B License, Newcomer Says
-UK chip startup Fractile in talks to raise at $6.5bn valuation, reports say
-Anthropic IPO filing will show AI backlash as a risk factor, sources say
 Bowman Consulting Announces $1B Cash Sale to Louisiana-based Private Equity Firm
 Carlyle, Longshore, Serent go for RCM platforms; Federal rules drive SEVA to healthcare price transparency sector
 PE backs specialty-focused healthcare RCM services: 8 deals
@@ -1998,3 +1980,21 @@ CFTC Moves to Add Stronger Prediction Market Advertising Rules
 Reflections from COP31: For companies, ‘a practical shift to action’
 Fixing the AI bottleneck: Get more value from the compute you already have
 2027년 유로존 성장률, 1.2%로 ‘강화’… 영국은 1.3%로 ‘둔화’
+News in brief: One-quarter of EU banks to boost green finance targets
+에어프랑스-KLM, 항공화물 건별 SAF 감축량 증빙 발급…화주 Scope 3 관리 지원
+SEC proxy guidance could deepen voting uncertainty, experts warn
+Indonesia Proposes High Price Tag for Green Power to Singapore
+Owning the Future: Impact Investing for Employee Ownership
+OpenAI’s Dour Revenue Report Sours Nascent AI Recovery
+Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day.
+Anthropic cofounder says most of this year's Claude models were trained with a lot less compute
+EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say
+Ukraine’s Ex Defense Chief Plans to Raise $1 Billion for Startup
+Trump Allies, ‘Inspector Gadget’ Creator Join SPAC Dealmakers Shrinking $2 Billion of IPO Plans
+[2026 PE 애뉴얼 리포트] UCK, 소비재 바이아웃 가속…회수 성과도 차곡차곡
+Global Growth Resilient But AI Risks to Test Buffers, OECD Says
+Yen Risks Further Slide as Payrolls Loom After US-Japan Talks
+Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap
+Agentic AI threats are here: What defenders can do now
+Why energy transition needs an ambition workforce plan
+The new EU Directive on combating corruption
