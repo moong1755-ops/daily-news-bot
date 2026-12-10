@@ -1,24 +1,3 @@
-‘민경장군’ 통했다…TS인베, 공구우먼 투자 3.6배 엑시트
-[뉴스모음] 삼전닉스 ‘3복층 반도체팹’ 추진… 생산량 150%↑ 外
-US eyes China overcapacity tariffs of 7.5% before Xi-Trump talks, Bloomberg News reports
-Trump threatens 50% tariffs on all cars and trucks from Canada amid trade fight
-US rates need to rise soon absent evidence of ongoing drop in inflation, Fed's Collins says
-2분기 신규 주담대 평균 2억829만원…대출 규제에 역대 최대폭↓
-'대출 규제' 영향...2분기 신규 주담대 역대 최대폭↓
-운용사들 '일괄 찬반행사' 여전…금감원 "의결권 충실 행사해라"
-The state of AI in 2026: On the road to ROI
-Can upstream oil and gas produce value from AI’s $230 billion pay zone?
-McKinsey’s Fangning Zhang on China’s growing role in life sciences R&D
-Cityblock acquires Homeward and raises $116 million to scale government-funded healthcare
-IFRS S1 and IFRS S2: When sustainability information becomes the language of capital markets
-MassMutual Ventures Launches $150 Million Climate Tech Startup Fund
-US Republicans target Big Four auditors over ‘climate activism’
-Aquila Energy Announces Strategic Partnership with CenterNode to Strengthen Its Renewable Energy EPC Platform
-Huawei AI Data Center Bid in Egypt Spurs US to Mull Counter
-SoftBank Mulls Up to $20 Billion Bond Sale for OpenAI Stake
-Anthropic continues compute-gobbling streak in $45 billion deal with Nscale
-StepStone Group Closes its Infrastructure Secondaries Fund, Raising $1.7 Billion Across the Fund and Related Separate Accounts
-EXCLUSIVE: BNP Paribas, KB Kookmin in talks for $2 billion Vietnam Techcombank stake, sources say
 Arga Labs is building a better way to train enterprise AI agents
 [공시모음] SK이노베이션, SKIET 흡수합병…"운영 효율성 향상 목적" 外
 휴온스, 휴온스랩 합병 철회 '통합 명분 누른 주주가치'
@@ -1998,3 +1977,24 @@ S&P "한국 내년 성장률 3.0%…한은과 수출·내수 회복세 시각차
 Fed hikes, signals more to come
 EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US
 Our Take: Bank supervision and FinCEN CDD – Dec 4, 2026
+TISFD, 사회·인권 공시체계 공개…중대성 평가와 별개로 15개 핵심 요인 공시 권고
+IATA·세계은행, SAF 공동조달 모델 추진…에어버스·보잉도 연료비 부담 나눈다
+셰브론 호주 고르곤 LNG, CCS 저장률 26%…탄소포집 비용은 예상치 3.8배
+Blue Forest raises $17 million to restore western landscapes.
+나눔비타민 ‘나비얌’, 경기도 아동급식카드 온라인 결제 서비스 정식 오픈
+EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say
+Nvidia-backed Nscale halts work on Anthropic data center over funding crunch
+Nscale pauses Anthropic data centre build, drops $1.65bn acquisition
+Quantum Startup Funding Hits All-Time High
+Blackstone Seeks to Raise $450 Million From Mphasis Share Sale
+EXCLUSIVE: Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say
+해외 투자자 낀 국내 스타트업 투자, 금액은 21% 늘고 건수는 35% 줄어…AI·후기 대형 라운드로 몰려
+[KDB생명 매각] IBK연금보험과 합병 땐 업계 10위권…재무적 실익은
+웰투시인베, 필름 가공업체 '씨엠에스' 인수
+Japan's Q3 GDP contraction widens on weak exports, inventories
+China's producer price inflation eases in November amid lower oil prices, soft demand
+Bessent says Iran's economy is collapsing as fresh sanctions target oil transport
+[제2026-34호] 기업저축 관점에서 본 최근 경상수지 흑자 평가
+EU Innovation Fund 2026 calls now open
+Korea in Global Low-Carbon Markets: Heat Pumps, Offshore Wind, and Power Grids
+2026 글로벌 CEO 설문조사 리포트
