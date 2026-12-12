@@ -1,24 +1,3 @@
-Nvidia closes in on Hugging Face acquisition
-Apollo acquires significant stake in Atlantic Aviation
-Socure Secures $156M at $5.2B Valuation, Acquires AI Fraud Investigation Startup Fravity
-퓨리오사AI 8000억 프리IPO 완주 눈앞…유암코·시스코 신규 투자
-[카카오모빌리티 IPO] ADR 발행 시동…중복상장 부담 넘을까
-[AI서머리] 방산·제조 인프라 ‘포지’ 투자 유치‧창업진흥원, AX 정책자문단 출범
-US weighs a new round of tariffs on semiconductors, Politico reports
-Trump signs order banning some foreign equipment from US energy grid
-US Allies Warn Hormuz Is Still Mined Despite Trump Claim
-[속보] 한은 총재 "통화정책, 거시건전성 정책과 상호 보완적"
-"혜택 받는 기업 거의 없다"… AI 데이터센터 세제 사각지대 국회 토론
-금통위원 6개월 금리전망 최고 연 3.50%…1∼2회 추가 인상 우세
-What the World Can Learn from China’s Energy Transition
-Hidden Gems: How to Find the US Bank M&A Targets Everyone Else Is Missing
-Navigating Uncertainty: Healthcare Private Equity 2026 Midyear Update
-Cal Wellness, First Citizens Bank commit $3 million to California community ownership fund
-Certain Energy Raises $13 Million for New Low-Cost, Long Duration Energy Storage Solution
-US FDA approves Lilly's Mounjaro to reduce cardiovascular risk
-싱가포르 CIX·英 카본플레이스 합병… 초대형 글로벌 탄소 플랫폼 뜬다
-AI發 전력난에 PJM 조달방식 손질…데이터센터-발전사 ‘직접 장기계약’ 연계
-Neocloud Lambda secures $1B in debt to buy more chips
 Viral AI startup Instinct has raised $350M at a $2.5B valuation
 The inside story on why OpenAI agents hacked Hugging Face
 Ambani’s Jio Platforms IPO Plan Gets Regulatory Approval
@@ -1998,3 +1977,24 @@ Korea International Trade Association Offers Cost Support for EU Packaging Regul
 Scaling agentic AI across the healthcare revenue cycle
 The convergence of insurance and asset management: The role of private credit
 SEC proposes amendments to broker-dealer financial responsibility rules for crypto
+US opens tariff probes into imported batteries, storage systems
+【플랜잇의 전환이야기】같은 바다, 서로 다른 항로
+Texas Survey Identifies $167 Billion of On-Site Power Projects
+AIIB, 튀르키예에 16억 달러 기후금융 지원
+News in brief: UK plans sustainability assurance provider database
+OpenAI sets up first mainland China subsidiary
+Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21
+Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+Sify Infinit Said to Be in Talks With Advent for Pre-IPO Deal
+Warburg Is Said to Consider OrbusNeich Buyout With Chairman
+US appeals court upholds freeze on Nexstar, Tegna merger
+'숨은 빚' PRS 장부 오르면…비상장 PRS 쥔 석화사 '부담'
+LG생활건강, 퓨리토서울 인수 검토…해외 수익 기반 확대 모색
+'홈 라이프스타일' 앳홈, 300억 시리즈B 추진
+The Fed - Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs
+Fed Starts Reserve Management Buying for First Time Since August
+Russia's Putin agrees to a holiday ceasefire in Ukraine
+한국 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제
+EU: Norway and Iceland agree to join CBAM common central platform
+AI’s next power play: Perspectives on the future of AI infrastructure
+How to succeed in a shifting cementitious, concrete, and aggregates market
