@@ -1,23 +1,3 @@
-South Africa lays groundwork for sovereign green bond
-Democrats slam ‘inappropriate pressure’ on credit ratings firms in ESG probe
-【ESG Deal】매스뮤추얼벤처스, 기후테크 펀드·필립스, EU 녹색채권·에메랄드AI, 자금 조달
-Sony Music, Warner sue Anthropic, alleging a “brazen campaign” of intellectual property theft
-Australian Minister Denies Softer Stance on Data Center Power
-Nvidia’s AI advantage is moving beyond the GPU
-Chinese carmakers grow market share in Europe with hybrid surge
-Open-weight AI companies are the Valley’s hottest acquisition targets
-Main, New Mountain, Marlin Equity target patient engagement tech; Specialty pharmacy, mental health needs drive Flexpoint’s sale of ArtesRx
-Petra- and SharpVue-backed Liberty Restoration acquires Midwest ServiceMaster franchisee
-BV Investment-backed Imagenet acquires data firm Analytica Consulting
-Great Point-backed VetnCare acquires Geary Veterinary Hospital
-China should be loosening budgetary policy. It’s doing the opposite
-A Great Rebalancing Is Coming
-An update on US consumer sentiment: Holiday budgeting begins
-Consumers don’t trust AI advice. They turn to it anyway.
-Your AI agents need performance management, too
-So, where exactly does the US energy transition stand?
-Why the built environment is impact investing’s most neglected frontier
-Amazon Agrees to Buy Power From Four Swedish Wind Farms
 [DailyRecipe] 중복 지원사업 폐지·축소…4조 줄여 이곳에 재투자한다
 US judge blocks Pentagon's Anthropic blacklisting
 Anthropic gets its first court win over the Pentagon’s supply-chain risk label
@@ -1998,3 +1978,23 @@ Trump May Hold Up Saudi Nuclear Deal Over Abraham Accords Pledge
 How four simultaneous shifts are remaking the auto industry
 How Pillar 3 ESG disclosures are changing under CRR III
 Health industry transformation: Key risks to watch
+EU, 디지털 제품여권 단일화 추진…강제노동 적발 시 여권 무효화·시장 퇴출
+Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise
+Palestine Impact Initiative mobilizes US funders for lending in the West Bank and Gaza
+De-risking African Agri-food Finance: Three Innovations to Mobilize More Capital
+The Case for Equity Program-Related Investments
+Perplexity raises at $35 billion valuation with participation from Nvidia
+OpenAI’s Skydive offers high-speed voice-controlled computer use
+Google’s new Gemini agent takes on Muse and Instinct
+Britain's Monzo Bank valued at $9.4 billion in latest fundraising
+Australia's corporate regulator proposes tougher rules for private credit funds
+Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027
+[신생 CVC 톺아보기/LX] 계열사 출자 마중물 550억 실탄…정책펀드로 외연 확장
+Kinolights Raises Series B Investment and Completes Watcha Acquisition, Expanding from Content Search to OTT Operations
+Trump, Xi at Odds Over Tariffs as G20 Begins With Cameras On
+BOJ’s Key Business Sentiment Gauge Rises, Supporting Rate Hike
+China Orders State Firms to Back Property, Push Reforms
+NHN KCP·신한은행, 예금토큰 온라인 결제 연동 완료...내년 3월 개시 목표
+EU Taxonomy Barometer 2025: Key Insights and Next Steps | EY - Belgium
+State of Customer Care 2027: Leaders pull ahead in race to agentic value
+The future of marketing: Unlocking enterprise growth with AI
