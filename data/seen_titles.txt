@@ -1,26 +1,3 @@
-How to Build Digital Health Platforms in Emerging Markets
-ESG round-up: UK announces £400 million Tropical Forests Forever Facility loan
-Seattle Times, Newsday sue OpenAI, Microsoft, alleging copyright infringement
-OpenAI acknowledges 'wiki incident' and need for more transparency around unintended AI behavior
-OpenAI’s rogue agents keep escaping, with no formal process to investigate them
-XDOF, just three months out of stealth, is in talks for a Series B at a $1.2B valuation
-[하이브 톺아보기] 4783억 손상에도 다시 美로…하이브 투자 성과 시험대
-Dangote Gets Regulator’s Approval for $1.6 Billion IPO
-기은·IBK증권 1200억 펀드 결성…코스닥 살린다
-52조원 ESS 시장 열린다…배터리 3사 LFP ‘증설 경쟁’
-'AUM 410억' 서진자산운용 매물로…지분 100% 매각 추진
-Inflation is back around the world—as is the fight against it
-윌러가 공개한 연준 ‘스트라이크존'…글로벌 증시 활짝
-US job growth expected to rebound in August; unemployment rate forecast steady at 4.1%
-Agentic AI can help treasury functions achieve up to 90% forecast accuracy: EY India report
-Semicon 2.0 notified: Government unveils support framework across India’s semiconductor value chain
-Why private credit is drawing regulatory scrutiny
-UK Proposes Major Overhaul of Corporate Sustainability Reporting Requirements
-Small Funds, Big Alpha: Matching LPs with Climate’s Emerging Managers
-Spain urges European Commission to add resilience to DNSH principle
-엔비디아, 허깅페이스 인수 발표‧RTX 스파크 PC 10월 출하
-TCS Plans One-Gigawatt Capacity Data Center in Southern India
-Belgium detains Chinese man on suspicion of semiconductor espionage
 Claret Capital raises €575m for fourth debt fund as ‘less sexy’ startups need access
 Eurazeo-backed T1A Acquires Flex IT to Form €150 Million Circular IT Platform
 Aliko Dangote, Investment Banks Sign Africa’s Biggest IPO Deal
@@ -1998,3 +1975,26 @@ Russia says it will ferry passengers to and from Crimea by boat after Ukrainian 
 Congress passes limited year-end tax bill with tax administration, retirement plan correction provisions
 Global IPO highlights in Q4 2026 and insights for future IPO candidates
 2027 Global Economic Outlook: the rising cost of growth
+네덜란드 대법원 자문단, 셸에 탄소감축률 강제 부과 반대…기업의 감축 책임은 인정
+Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell
+Canada taxonomy consults on natural gas and nuclear criteria
+Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy
+Resilience in 2027: Record heat puts insurability in focus
+US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition
+EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters
+Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+Dronemaker Quantum Systems Extends Round to Hit $11 Billion Value on Path to IPO
+CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE
+Definitive Healthcare Agrees to Be Acquired by Advent
+[2027 LS 프리뷰] LS, 일렉트릭 영업익 1조 눈앞…'풋옵션·상장'은 걸림돌
+[LP Radar] 대전투자금융 500억 출자사업에 24곳 지원
+[새내기 상장사 점검] 니어스랩, 내년 '카이든' 175억 수출 예고…해외 수주잔고 '텅텅'
+Trump announces 100% tariff on US anthracite coal imports on national security grounds
+New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back
+China summons chipmakers over threat from new US export controls, FT reports
+내년 정부 기업 R&D 예산 역대 최대, 투자받은 스타트업엔 1조3천억 원… 신규과제는 줄어
+통화정책방향 관련 총재 기자간담회 (2026.11)
+내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성
+Leading through uncertainty: Key takeaways from KPMG’s 12th CEO Outlook
+Luxembourg adopts first phase of ViDA legislation
+미국 중간선거 이후, 한국 기업은 무엇을 준비해야 할까요?
