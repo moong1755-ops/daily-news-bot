@@ -1,19 +1,3 @@
-Anthropic CEO outlines plan to slow AI development
-Powering AI is an architecture problem
-Stonepeak CEO Backs Australia’s Renewable Power Data Center Push
-OpenAI’s Sam Altman says it would be ‘ill-advised’ to go public in 2026
-Mecka AI nears $500M valuation in Sequoia-led deal amid rush for robot training data
-An Anthropic researcher’s doomsday warning comes at a very interesting time
-The speed problem: How frontier AI exposes weakness in enterprise cybersecurity
-The AI economy: Interconnected forces, feedback loops, and speeds of change
-Building profitable EVs: Ten structural design moves to cut material costs
-Appalachian Community Capital secures $3.4 million through community notes
-SFDR 2.0, 전문투자자 전용 대체투자펀드 분류 예외로…유럽의회 ECON 협상안 채택
-【데일리 ESG 정책 브리핑】정부·산업계, 태양광산업협의체 가동, 기후테크 경진대회 10개 팀 선정 등
-xAI has quietly built a massive battery at its Memphis data center hub
-Y Combinator’s Garry Tan wants US open-weight AI labs to ‘distill’ frontier models, too
-3차원 영상과 로봇으로 골절 맞춘다…에어스 ‘RONAVIS’ 혁신의료기기 지정
-Anthropic selects Nasdaq for IPO, Business Insider reports
 EXCLUSIVE: Nvidia in talks to invest in Anthropic’s mega IPO, sources say
 Avesi Partners-backed Danforth Health acquires rare disease consultancy Ambit
 [News Briefing] 군공 블라인드펀드 경쟁률 2.5대 1, 'VIG·어펄마' 출사표
@@ -1998,3 +1982,19 @@ Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, gover
 The UK Tokenisation Roadmap
 How interconnected risk and AI are reshaping the insurance CRO agenda
 US DOL Final Rule Raises Prevailing Wage Levels
+플랜1.5, “2035 CCUS 감축목표 하향 조정 필요
+Energy storage had a big 2026. Its future looks even brighter.
+[AI서머리] DHP, K-디지털헬스케어 글로벌 리포트 발간‧로컬콘텐츠랩, ‘2026 로컬라이브랩’ 개최
+Trump will not sign China AI chip bill but will let it become law
+Google rolls out Gemini safeguards to curb cryptography risks
+Big Tech Will Pay $200K for People Who Can Flip the Data Center NIMBYs
+Ares Curbs Private Credit Fund Redemptions as 11.9% Request Exit
+From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026
+AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush
+[하우스 분석 | 신한투자증권] IPO 3부 체제 부활, 김민정·김민철 부서장 발탁
+GC케어, 인수금융 상환후 달라진 'GC메디아이 지분 활용법'
+썬테크, SI·FI서 90억 유치…몸값 300억대
+Oil prices settle lower, shaking off US strike on Cuba
+Iran says no talks with US unless sanctions lifted, naval blockade ended
+Philippine Central Bank Mulls Ending Bond-Loss Relief for Banks
+[앵커리포트] 한은 세종행…정책 공조 vs 독립성 훼손
