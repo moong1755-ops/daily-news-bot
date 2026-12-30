@@ -1,23 +1,3 @@
-DNSH could hinder taxonomy uptake in emerging markets, CBI warns
-탄소회계 SW M&A 가속…Scope 3·LCA·공시 ‘한 플랫폼’으로
-OpenAI buys smartphone camera maker Glass Imaging for $300 million, report says
-Microsoft’s new AI ‘code of conduct’ tells models not to hack systems or trick humans
-Superhuman acquires YC-backed notetaker Fathom as productivity platforms push for agentic work
-AI infrastructure company Cornelis raises $205M to chip away at Nvidia’s dominance
-Dell's DFO Management and Sequence to take Baldwin private in $7.7 billion deal
-Electra Therapeutics targets $977.6 million valuation in US IPO
-블랙스톤, AI 데이터센터 액체냉각에 베팅... FCH 인수
-[국민성장펀드] 미래에셋 YB-OB 합작…친정연대한 브레인 3000억 결성
-[영상 | 이슈모니터] 해외기업의 코스닥 상장, 제2의 붐 시작됐다
-US 10-Year Yield Breaches 5% as Inflation, Supply Worries Mount
-Germany to Lobby EU on China Policy, May Seek More Tariffs
-US imposes fresh sanctions on Russia's VTB Bank over alleged Iran ties
-미 연준 금리 올릴까 긴장 고조…당국, F4 회의 등 대응 착수
-Zero-emission trucks: Accelerating Europe’s transition
-You’re Asking the Wrong Questions about Climate Resilience
-US revises Section 338 tariffs on Canadian goods and imposes targeted import bans
-세계기온 1.5도 상승선, 불과 몇 년 안에 넘어선다
-ESG round-up: Commission sets date for EU climate resilience package
 EU ETS 개편 초안, 배출권 수입 75% 산업 탈탄소 재투자…무상할당 조건도 강화
 오픈AI, 데이터 에이전트‧금융 특화 챗GPT‧음성 모델 API 공개
 US data centers could consume more natural gas than Germany and Japan combined by 2035
@@ -1998,3 +1978,23 @@ China condemns US strike on Cuba but hails steady ties with Washington
 Private markets trends: what will drive future growth?
 Automotive industry: Making fragile supply chains more robust
 2027-2029 SSM Supervisory Priorities
+Mr. Mind Adds Handwritten Letters to AI Care… Expands In-Person Care for Older Adults Living Alone
+삼성물산 건설, 미국 발전사업 본격화…IPP 전담법인 설립
+Geothermal promises to start reshaping the grid in 2027
+Deloitte, Credibl Partner on Sustainability Reporting and Data Solution in Japan
+RIP : The clean energy companies that bit the dust in 2026
+AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows
+EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says
+Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns
+Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom
+Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250M
+Coloured Ties Acquires Saskatchewan Hydrogen and Helium Permits and Announces Board Changes
+AidALL, Which Brings ‘Reflexes’ to Robots, Raises KRW 1 Billion Investment from MYSC
+SGC E&C, 준공 후 미분양 여파…채무 470억 인수
+'적자 수렁' 람다256 자본 떠받친 비상장주식…지분가치 1700배↑ 추산
+White House Hails Cuba Strike as Trump Hosts Regional Leaders
+North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump
+Gold Holds Decline as Treasury Yields Climb on Inflation Risk
+Top 10 business risks and opportunities for mining and metals in 2027
+EY Global Regulatory Network: navigating financial services regulation
+GST Amendment Bills, 2026 introduced in the Lok Sabha
